@@ -1,0 +1,48 @@
+# Ignore next.js build output
+.next
+.vercel
+node_modules
+out
+# Ignore environment variable files
+.env.local
+.env.development.local
+.env.test.local 
+.env.production.local
+# Ignore log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Ignore editor settings
+.vscode/
+.idea/  
+*.sublime-project
+*.sublime-workspace
+# Ignore dependency directories
+bower_components/
+jspm_packages/
+# Ignore coverage directory
+coverage/
+# Ignore temporary files
+*.tmp
+*.swp
+*~
+# Ignore build directories
+dist/   
+build/
+# Ignore test output
+test-output/
+# Ignore cache directories
+.cache/
+.next/cache/
+.nuxt/cache/
+# Ignore static site generation output
+out/
+# Ignore specific file types
+*.log
+*.bak
+*.old
+*.backup

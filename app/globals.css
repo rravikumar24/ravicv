@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===========================
+   Global Layout
+=========================== */
+:root {
+  --resume-width: 900px;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Arial;
+  background: #f5f5f5;
+}
+
+#resume-root {
+  width: 794px;              /* A4 width (print safe) */
+  margin: 0 auto;
+}
+
+.resume-container {
+  width: min(var(--resume-width), 100%);
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 6px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   Header
+=========================== */
+.header-top {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.header-top h1 {
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.header-top p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+/* ===========================
+   Sections
+=========================== */
+.section {
+  margin-top: 18px;
+}
+
+.section-title {
+  color: #1e88e5;
+  font-weight: 700;
+  display: inline-block;
+  border-bottom: 2px solid #1e88e5;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+  font-size: 13px;
+  width: 100%;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.date-right {
+  float: right;
+  color: #666;
+  font-size: 12px;
+}
+
+ul {
+  margin-top: 8px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  text-decoration: underline;
+  color: #1e88e5;
+}
+
+/* ===========================
+   Page Break Safety (IMPORTANT)
+=========================== */
+
+/* Prevent cutting inside blocks */
+.section,
+.project-block,
+.experience-block,
+.education-block {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.page-break {
+  page-break-before: always;
+  break-before: page;
+  display: block !important;
+}
+
+
+/* ===========================
+   Print Mode
+=========================== */
+@media print {
+
+  @page {
+    size: A4;
+    margin: 1mm;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #ffffff;
+  }
+
+   .print-area {
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  #resume-root {
+    width: 100%;
+    max-width: 794px;
+    margin: 0 auto;
+  }
+
+  .resume-container {
+    box-shadow: none;
+    padding: 16px;
+  }
+
+  /* Remove hover/links styling for print */
+  a {
+    color: #1e88e5;
+    text-decoration: none;
+  }
+
+
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+    .no-print {
+    display: none !important;
+  }
+}

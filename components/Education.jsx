@@ -1,0 +1,2 @@
+import SectionTitle from "./SectionTitle";
+export default function Education(){return(<div className="section"><SectionTitle title="Education"/><p className="small font-semibold mt-2">B.Sc (Computer Application)</p><p className="small">Kolhan University, Chaibasa, Jharkhand — 2017 | 71.92%</p></div>);}

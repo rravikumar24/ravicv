@@ -1,0 +1,2 @@
+import SectionTitle from "./SectionTitle";
+export default function Achievements(){return(<div className="section"><SectionTitle title="Key Achievements"/><ul className="small mt-2 list-disc ml-6"><li>Delivered 20+ production-grade web applications for enterprise clients.</li><li>Improved page load performance by up to 42% using SSR & caching.</li><li>Reduced UI feature delivery time by 30% using reusable components.</li><li>Mentored 3 junior developers on React patterns & clean code standards.</li></ul></div>);}
